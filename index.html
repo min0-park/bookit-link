@@ -32,8 +32,13 @@
           background:linear-gradient(160deg,#7459f433,var(--panel) 65%); transition:transform .2s; }
   .card:hover { transform:translateY(-2px); }
   .card + .card { margin-top:14px; }
+  .book { display:flex; align-items:center; gap:16px; margin-bottom:18px; }
+  .book img { width:96px; height:auto; flex:none; border-radius:4px 8px 8px 4px; box-shadow:0 8px 20px #000a; }
+  .book b { margin:4px 0 0; font-size:19px; }
+  .book small, .book b { display:block; }
   .card small { display:block; color:var(--purple-soft); font-size:13px; font-weight:700; }
   .card b { display:block; margin:4px 0 20px; font-size:23px; line-height:1.4; letter-spacing:-.045em; }
+  .card .book b { margin:4px 0 0; font-size:19px; }
   .btn { display:flex; justify-content:center; gap:.5em; padding:15px 26px; border-radius:999px;
          background:var(--purple); font-weight:700; transition:background .2s; }
   .card:hover .btn { background:#8a73ff; }
@@ -69,9 +74,25 @@
       <span style="display:block; margin-top:1.7em; text-wrap:balance">책이 만드는 변화와 그 변화를 이어가는 사람들의 힘을 믿습니다.</span>
     </p>
 
+    <a class="card" href="https://bookit-claude-challenge.min0-97.workers.dev/">
+      <span class="book">
+        <img src="https://bookit-claude-challenge.min0-97.workers.dev/assets/book-cover.png" alt="요즘 일잘러를 위한 클로드 실무 완전정복 표지">
+        <span>
+          <small>모집 중 · 21일 챌린지</small>
+          <b>클로드 실무<br>완전정복 챌린지</b>
+        </span>
+      </span>
+      <span class="btn">클로드 챌린지 신청하기 <span aria-hidden="true">→</span></span>
+    </a>
+
     <a class="card" href="https://bookit-etf-challenge.min0-97.workers.dev/">
-      <small>모집 중 · 12/28 ~ 1/7</small>
-      <b>나만의 ETF 포트폴리오<br>만들기 챌린지</b>
+      <span class="book">
+        <img src="etf-cover.jpg" alt="ETF 쉽게 고르기 표지">
+        <span>
+          <small>모집 중 · 12/28 ~ 1/7</small>
+          <b>나만의 ETF<br>포트폴리오 챌린지</b>
+        </span>
+      </span>
       <span class="btn">ETF 챌린지 신청하기 <span aria-hidden="true">→</span></span>
     </a>
 
